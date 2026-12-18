@@ -1,6 +1,6 @@
 # Rocket Stock
 
-**Stock** des lieux, extrait de Rocket Place, sur la stack des briques Rocket (même schéma que Rocket Clean). Socle commun : [rocket-core](https://github.com/fayouz/rocket-core) (bundle Symfony `rocket/core-bundle` + layer Nuxt `@rocket/core`), à lire avant de modifier les comptes, le SSO, les applications, le tableau de bord ou la mise en page : ce code n'est pas ici.
+**Stock** des lieux, extrait de Rocket Place, sur la stack des briques Rocket (même schéma que Rocket Clean). Socle commun : [rocket-core](https://github.com/loussatech/rocket-core) (bundle Symfony `rocket/core-bundle` + layer Nuxt `@rocket/core`), à lire avant de modifier les comptes, le SSO, les applications, le tableau de bord ou la mise en page : ce code n'est pas ici.
 
 ## Repères
 - `app_id` `stock`, jetons d'application `rst_…`, ports front 4100 · api 9100 · docs 4101. Base de dev : conteneur `rocket-stock-db` (postgres:16-alpine, 127.0.0.1:55439, app/app), `.env.local` / `.env.test.local` non suivis.

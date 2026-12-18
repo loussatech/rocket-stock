@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de Rocket Stock. Format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions [SemVer](https://semver.org/lang/fr/).
 
+## [0.3.1] - 2026-12-18
+
+### Modifié
+- Dépôts et images sous l'organisation loussatech.
+
 ## [0.3.0] - 2026-09-28
 
 ### Modifié

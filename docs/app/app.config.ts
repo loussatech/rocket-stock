@@ -7,6 +7,6 @@ export default defineAppConfig({
   },
   site: {
     title: 'Rocket Stock',
-    repository: 'https://github.com/fayouz/rocket-stock',
+    repository: 'https://github.com/loussatech/rocket-stock',
   },
 })
