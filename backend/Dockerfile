@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.7
-# Production image of the API (target "prod"), published by the CI to ghcr.io/fayouz/rocket-stock-api.
+# Production image of the API (target "prod"), published by the CI to ghcr.io/loussatech/rocket-stock-api.
 # Alpine FrankenPHP runtime; Composer and the build steps stay in the "build" stage (not shipped).
 FROM dunglas/frankenphp:1-php8.4-alpine AS base
 

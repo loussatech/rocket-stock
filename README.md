@@ -1,6 +1,6 @@
 # Rocket Stock
 
-**Stock** des lieux (logements, locaux…) : catalogue (consommables, linge, équipements), niveaux par lieu et emplacement (quantité **et** OK / Bas / Vide), mouvements idempotents (usage location / perso), magasins et offres, liste de courses et paniers cochés en magasin, équipements (garantie, notice Rocket Cloud), export du bilan de consommation, alertes de stock bas (Rocket Mailer, désactivées par défaut). Extrait de [rocket-place](https://github.com/fayouz/rocket-place) ; brique du Middleware Rocket, sur le socle [rocket-core](https://github.com/fayouz/rocket-core).
+**Stock** des lieux (logements, locaux…) : catalogue (consommables, linge, équipements), niveaux par lieu et emplacement (quantité **et** OK / Bas / Vide), mouvements idempotents (usage location / perso), magasins et offres, liste de courses et paniers cochés en magasin, équipements (garantie, notice Rocket Cloud), export du bilan de consommation, alertes de stock bas (Rocket Mailer, désactivées par défaut). Extrait de [rocket-place](https://github.com/loussatech/rocket-place) ; brique du Middleware Rocket, sur le socle [rocket-core](https://github.com/loussatech/rocket-core).
 
 | Dossier | Stack |
 |---|---|
@@ -98,8 +98,8 @@ Publiées par la CI (workflow réutilisable `docker-images.yml` de rocket-core) 
 
 | Image | Contenu |
 | --- | --- |
-| `ghcr.io/fayouz/rocket-stock-api` | API Symfony + worker (FrankenPHP Alpine, `composer --no-dev`, opcache, cible `prod` de `backend/Dockerfile`) |
-| `ghcr.io/fayouz/rocket-stock-front` | Front Nuxt (`.output` seul, `node:22-alpine`, utilisateur `node`, cible `prod` de `frontend/Dockerfile`) |
+| `ghcr.io/loussatech/rocket-stock-api` | API Symfony + worker (FrankenPHP Alpine, `composer --no-dev`, opcache, cible `prod` de `backend/Dockerfile`) |
+| `ghcr.io/loussatech/rocket-stock-front` | Front Nuxt (`.output` seul, `node:22-alpine`, utilisateur `node`, cible `prod` de `frontend/Dockerfile`) |
 
 - Tags : `vX.Y.Z`, `X.Y.Z`, `X.Y`, `latest` (dernier tag) et `sha-<commit>` ; multi-arch `linux/amd64` + `linux/arm64` ; labels OCI (source, version, révision), SBOM et provenance.
 - Sur les PR et branches : build `linux/amd64` de validation + tests de fumée, jamais poussé.

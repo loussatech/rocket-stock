@@ -33,8 +33,8 @@ export default defineNuxtConfig({
       pwa: true,
       apiBase: 'http://localhost:9100',
       // Dashboard shortcuts.
-      docsUrl: 'https://github.com/fayouz/rocket-stock/tree/develop/docs/content',
-      changelogUrl: 'https://github.com/fayouz/rocket-stock/blob/develop/CHANGELOG.md',
+      docsUrl: 'https://github.com/loussatech/rocket-stock/tree/develop/docs/content',
+      changelogUrl: 'https://github.com/loussatech/rocket-stock/blob/develop/CHANGELOG.md',
     },
   },
 })
